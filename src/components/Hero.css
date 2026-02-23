@@ -1,0 +1,231 @@
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    padding-top: 90px;
+}
+
+/* ── BACKGROUND ── */
+.hero__bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.hero__bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+    transform-origin: center;
+    animation: heroImgZoom 12s var(--ease-out) forwards;
+}
+
+@keyframes heroImgZoom {
+    from {
+        transform: scale(1.08);
+    }
+
+    to {
+        transform: scale(1);
+    }
+}
+
+.hero__bg-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(10, 30, 61, 0.88) 0%, rgba(10, 30, 61, 0.7) 50%, rgba(18, 41, 82, 0.82) 100%);
+}
+
+.hero__bg-gradient {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 40%;
+    background: linear-gradient(to top, var(--c-off-white) 0%, transparent 100%);
+}
+
+/* ── ORBS ── */
+.hero__orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.15;
+    animation: float 8s ease-in-out infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.hero__orb--1 {
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, #2E8BC0, transparent 70%);
+    top: -100px;
+    right: -80px;
+    animation-delay: 0s;
+}
+
+.hero__orb--2 {
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, #C9973B, transparent 70%);
+    bottom: 100px;
+    right: 200px;
+    animation-delay: 3s;
+}
+
+/* ── CONTENT ── */
+.hero__content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+    max-width: 720px;
+    padding-bottom: 6rem;
+}
+
+/* ── HEADLINE ── */
+.hero__headline {
+    color: var(--c-white);
+    letter-spacing: -0.02em;
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.2);
+}
+
+.hero__headline-accent {
+    background: linear-gradient(135deg, #4AB0E8 0%, #C9973B 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ── SUB ── */
+.hero__sub {
+    color: rgba(255, 255, 255, 0.82);
+    font-size: clamp(1rem, 2vw, 1.15rem);
+    max-width: 540px;
+    line-height: 1.7;
+}
+
+.hero__sub strong {
+    color: var(--c-white);
+    font-weight: 600;
+}
+
+/* ── CTA ROW ── */
+.hero__cta-row {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.hero__cta-primary {
+    font-size: 1rem;
+    padding: 0.95rem 2.2rem;
+    animation: pulse-ring 3s ease-in-out infinite;
+}
+
+/* ── TRUST ── */
+.hero__trust {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-top: 0.5rem;
+}
+
+.hero__trust-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.hero__trust-icon {
+    font-size: 1.5rem;
+    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.3));
+}
+
+.hero__trust-label {
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--c-white);
+}
+
+.hero__trust-sub {
+    font-size: 0.78rem;
+    color: rgba(255, 255, 255, 0.55);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* ── SCROLL INDICATOR ── */
+.hero__scroll {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    animation: fadeIn 1.5s 1s both;
+}
+
+.hero__scroll-dot {
+    width: 28px;
+    height: 44px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-radius: 14px;
+    position: relative;
+}
+
+.hero__scroll-dot::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 6px;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 2px;
+    animation: scrollDot 2s ease-in-out infinite;
+}
+
+@keyframes scrollDot {
+    0% {
+        top: 6px;
+        opacity: 1;
+    }
+
+    80% {
+        top: 24px;
+        opacity: 0;
+    }
+
+    100% {
+        top: 6px;
+        opacity: 0;
+    }
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+    .hero__content {
+        max-width: 100%;
+        padding-bottom: 5rem;
+    }
+
+    .hero__trust {
+        gap: 1.2rem;
+    }
+
+    .hero__cta-row {
+        flex-direction: column;
+    }
+
+    .hero__cta-row .btn {
+        justify-content: center;
+    }
+}

@@ -1,0 +1,265 @@
+/* =========================================
+   BLISS DENTAL CARE — DESIGN SYSTEM
+   Style: Soft UI Evolution + Glassmorphism
+   Colors: Deep Navy + Clinical White + Sky Blue + Gold
+   Typography: Plus Jakarta Sans + Inter
+   ========================================= */
+
+:root {
+  /* ── CORE COLORS ── */
+  --c-navy:        #0A1E3D;
+  --c-navy-mid:    #122952;
+  --c-navy-light:  #1A3D6E;
+  --c-blue:        #1A6FA8;
+  --c-blue-light:  #2E8BC0;
+  --c-sky:         #E8F4FD;
+  --c-gold:        #C9973B;
+  --c-gold-light:  #E4B65A;
+  --c-white:       #FFFFFF;
+  --c-off-white:   #F7FAFE;
+  --c-text-dark:   #0D1B2E;
+  --c-text-mid:    #2D4A6B;
+  --c-text-muted:  #6B8CAE;
+  --c-border:      #D6E8F5;
+
+  /* ── GRADIENTS ── */
+  --grad-hero:     linear-gradient(135deg, #0A1E3D 0%, #0F2E55 40%, #1A4A80 100%);
+  --grad-blue:     linear-gradient(135deg, #1A6FA8 0%, #2E8BC0 100%);
+  --grad-gold:     linear-gradient(135deg, #C9973B 0%, #E4B65A 100%);
+  --grad-card:     linear-gradient(145deg, rgba(255,255,255,0.95), rgba(232,244,253,0.7));
+
+  /* ── GLASS ── */
+  --glass-bg:      rgba(255, 255, 255, 0.08);
+  --glass-border:  rgba(255, 255, 255, 0.15);
+  --glass-blur:    blur(20px);
+
+  /* ── SHADOWS ── */
+  --shadow-sm:     0 2px 8px rgba(10,30,61,0.08);
+  --shadow-md:     0 8px 32px rgba(10,30,61,0.12);
+  --shadow-lg:     0 20px 60px rgba(10,30,61,0.16);
+  --shadow-blue:   0 8px 32px rgba(26,111,168,0.3);
+  --shadow-gold:   0 8px 32px rgba(201,151,59,0.3);
+
+  /* ── TYPOGRAPHY ── */
+  --font-head: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* ── SPACING ── */
+  --space-xs:  0.5rem;
+  --space-sm:  1rem;
+  --space-md:  1.5rem;
+  --space-lg:  2.5rem;
+  --space-xl:  4rem;
+  --space-2xl: 6rem;
+
+  /* ── BORDER RADIUS ── */
+  --radius-sm:   8px;
+  --radius-md:   16px;
+  --radius-lg:   24px;
+  --radius-xl:   32px;
+  --radius-pill: 9999px;
+
+  /* ── TRANSITIONS ── */
+  --ease-out:   cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --t-fast:     150ms;
+  --t-med:      280ms;
+  --t-slow:     500ms;
+}
+
+/* ── RESET ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: var(--font-body);
+  background: var(--c-off-white);
+  color: var(--c-text-dark);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img { display: block; max-width: 100%; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+/* ── TYPOGRAPHY SCALE ── */
+h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.15; }
+h1 { font-size: clamp(2.4rem, 5vw, 4rem); font-weight: 800; }
+h2 { font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 700; }
+h3 { font-size: clamp(1.2rem, 2.5vw, 1.5rem); font-weight: 600; }
+h4 { font-size: 1.1rem; font-weight: 600; }
+p  { font-size: 1rem; line-height: 1.7; }
+
+/* ── LAYOUT ── */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+}
+.section { padding: var(--space-2xl) 0; }
+
+/* ── KEYFRAME ANIMATIONS ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(32px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.92); }
+  to   { opacity: 1; transform: scale(1); }
+}
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-10px); }
+}
+@keyframes pulse-ring {
+  0%   { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(26,111,168,0.5); }
+  70%  { transform: scale(1);    box-shadow: 0 0 0 16px rgba(26,111,168,0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(26,111,168,0); }
+}
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* ── ANIMATION CLASSES ── */
+.anim-fade-up  { animation: fadeUp  0.7s var(--ease-out) both; }
+.anim-fade-in  { animation: fadeIn  0.7s var(--ease-out) both; }
+.anim-scale-in { animation: scaleIn 0.5s var(--ease-out) both; }
+.anim-delay-1  { animation-delay: 0.1s; }
+.anim-delay-2  { animation-delay: 0.2s; }
+.anim-delay-3  { animation-delay: 0.3s; }
+.anim-delay-4  { animation-delay: 0.4s; }
+.anim-delay-5  { animation-delay: 0.5s; }
+
+/* ── BUTTONS ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 2rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+  transition: all var(--t-med) var(--ease-out);
+  position: relative;
+  overflow: hidden;
+}
+.btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0);
+  transition: background var(--t-fast);
+}
+.btn:hover::before { background: rgba(255,255,255,0.1); }
+.btn:active { transform: scale(0.97); }
+
+.btn-primary {
+  background: var(--grad-blue);
+  color: var(--c-white);
+  box-shadow: var(--shadow-blue);
+}
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(26,111,168,0.4); }
+
+.btn-gold {
+  background: var(--grad-gold);
+  color: var(--c-white);
+  box-shadow: var(--shadow-gold);
+}
+.btn-gold:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(201,151,59,0.4); }
+
+.btn-outline {
+  background: transparent;
+  color: var(--c-white);
+  border: 2px solid rgba(255,255,255,0.5);
+  backdrop-filter: blur(8px);
+}
+.btn-outline:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.8); transform: translateY(-2px); }
+
+.btn-outline-blue {
+  background: transparent;
+  color: var(--c-blue);
+  border: 2px solid var(--c-blue);
+}
+.btn-outline-blue:hover { background: var(--c-blue); color: var(--c-white); transform: translateY(-2px); }
+
+/* ── BADGE ── */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 1rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.badge-blue  { background: var(--c-sky); color: var(--c-blue); border: 1px solid var(--c-border); }
+.badge-gold  { background: rgba(201,151,59,0.12); color: var(--c-gold); border: 1px solid rgba(201,151,59,0.3); }
+.badge-white { background: rgba(255,255,255,0.15); color: var(--c-white); border: 1px solid rgba(255,255,255,0.25); backdrop-filter: blur(8px); }
+
+/* ── GLASS CARD ── */
+.glass-card {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border-radius: var(--radius-lg);
+}
+
+/* ── SECTION LABELS ── */
+.section-label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+.section-label::before {
+  content: '';
+  width: 32px;
+  height: 3px;
+  background: var(--grad-blue);
+  border-radius: 2px;
+}
+.section-label span {
+  font-family: var(--font-head);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-blue);
+}
+
+/* ── STAR RATING ── */
+.stars { display: flex; gap: 3px; }
+.star-filled { color: #F5B042; }
+.star-empty  { color: #D1D9E0; }
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--c-sky); }
+::-webkit-scrollbar-thumb { background: var(--c-blue-light); border-radius: 3px; }
+
+/* ── PREFERS REDUCED MOTION ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .container { padding: 0 1.25rem; }
+  .section { padding: var(--space-xl) 0; }
+}

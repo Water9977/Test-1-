@@ -26,7 +26,7 @@
 
 .gallery__subtitle {
     font-size: 1.1rem;
-    color: #556680;
+    color: var(--c-text-muted);
     line-height: 1.6;
 }
 
@@ -70,7 +70,7 @@
 .gallery__overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, rgba(10, 30, 61, 0.8) 0%, transparent 60%);
+    background: linear-gradient(to top, rgba(15, 23, 42, 0.8) 0%, transparent 60%);
     display: flex;
     align-items: flex-end;
     padding: 2rem;
@@ -90,7 +90,7 @@
 /* ── Hover Effects ── */
 .gallery__item:hover {
     transform: translateY(-8px);
-    box-shadow: 0 20px 40px rgba(10, 30, 61, 0.15);
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.15);
 }
 
 .gallery__item:hover .gallery__img {

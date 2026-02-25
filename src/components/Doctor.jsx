@@ -38,7 +38,7 @@ export default function Doctor() {
 
                             <div className="doctor__stats">
                                 <div className="doctor-stat">
-                                    <div className="doctor-stat__num">15+</div>
+                                    <div className="doctor-stat__num">14+</div>
                                     <div className="doctor-stat__label">Years Experience</div>
                                 </div>
                                 <div className="doctor-stat">
@@ -46,7 +46,7 @@ export default function Doctor() {
                                     <div className="doctor-stat__label">Patients Treated</div>
                                 </div>
                                 <div className="doctor-stat">
-                                    <div className="doctor-stat__num">4.9★</div>
+                                    <div className="doctor-stat__num">5.0★</div>
                                     <div className="doctor-stat__label">Patient Rating</div>
                                 </div>
                             </div>

@@ -31,20 +31,7 @@ export default function Navbar({ scrolled }) {
             <div className="container navbar__inner">
                 {/* Logo */}
                 <a className="navbar__logo" href="#home" onClick={() => handleNav('#home')} aria-label="Bliss Dental Care Home">
-                    <svg className="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <circle cx="20" cy="20" r="20" fill="url(#lg-nav)" />
-                        <path d="M20 8C16.5 8 14 10 12.5 12.2C11 10 8.5 8 5 8v2.5c2.5 0 4.5 1.5 5.5 3.8C8.8 16.5 8 18.8 8 21c0 5.8 3.5 13 12 13s12-7.2 12-13c0-2.2-.8-4.5-2.5-6.7C30.5 11.5 32.5 10 35 10V7.5c-3.5 0-6 2-7.5 4.2C26 9.8 23.5 8 20 8z" fill="white" />
-                        <defs>
-                            <linearGradient id="lg-nav" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
-                                <stop stopColor="#1A6FA8" />
-                                <stop offset="1" stopColor="#0E4B75" />
-                            </linearGradient>
-                        </defs>
-                    </svg>
-                    <div className="logo-text">
-                        <span className="logo-text__main">Bliss Dental</span>
-                        <span className="logo-text__sub">Care</span>
-                    </div>
+                    <img src="/images/logo/logo_transparent.png" alt="Bliss Dental Care" className="logo-image" />
                 </a>
 
                 {/* Desktop Nav */}

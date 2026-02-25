@@ -26,22 +26,7 @@ export default function Footer() {
                         {/* Brand */}
                         <div className="footer__brand">
                             <div className="footer__logo">
-                                <div className="footer__logo-icon" aria-hidden="true">
-                                    <svg viewBox="0 0 40 40" fill="none" width="36" height="36">
-                                        <path d="M20 4C13 4 8 9 8 16c0 4 2 7.5 5 9.5L15 36h10l2-10.5c3-2 5-5.5 5-9.5 0-7-5-12-12-12z" fill="url(#f-grad)" />
-                                        <circle cx="17" cy="16" r="2.5" fill="rgba(255,255,255,0.6)" />
-                                        <circle cx="23" cy="16" r="2.5" fill="rgba(255,255,255,0.6)" />
-                                        <defs>
-                                            <linearGradient id="f-grad" x1="8" y1="4" x2="32" y2="36" gradientUnits="userSpaceOnUse">
-                                                <stop stopColor="#2E8BC0" /><stop offset="1" stopColor="#1A6FA8" />
-                                            </linearGradient>
-                                        </defs>
-                                    </svg>
-                                </div>
-                                <div>
-                                    <div className="footer__logo-name">Bliss Dental Care</div>
-                                    <div className="footer__logo-tagline">Your Smile, Our Passion</div>
-                                </div>
+                                <img src="/images/logo/logo_transparent.png" alt="Bliss Dental Care" className="footer__logo-image" />
                             </div>
                             <p className="footer__desc">
                                 Premium dental care for the whole family in Sector 61, Noida.

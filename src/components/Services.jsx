@@ -12,7 +12,7 @@ const SERVICES = [
                 <path d="M17 17l4 4M27 27l4 4M27 17l-4 4M17 27l4 4" stroke="url(#s1-grad)" strokeWidth="2" strokeLinecap="round" />
                 <defs>
                     <linearGradient id="s1-grad" x1="10" y1="10" x2="38" y2="38" gradientUnits="userSpaceOnUse">
-                        <stop stopColor="#1A6FA8" /><stop offset="1" stopColor="#2E8BC0" />
+                        <stop stopColor="#0284c7" /><stop offset="1" stopColor="#0ea5e9" />
                     </linearGradient>
                 </defs>
             </svg>
@@ -33,7 +33,7 @@ const SERVICES = [
                 <path d="M21 22v4M27 22v4" stroke="url(#s2-grad)" strokeWidth="2" strokeLinecap="round" />
                 <defs>
                     <linearGradient id="s2-grad" x1="10" y1="10" x2="38" y2="38" gradientUnits="userSpaceOnUse">
-                        <stop stopColor="#C9973B" /><stop offset="1" stopColor="#E4B65A" />
+                        <stop stopColor="#d97706" /><stop offset="1" stopColor="#f59e0b" />
                     </linearGradient>
                 </defs>
             </svg>
@@ -53,7 +53,7 @@ const SERVICES = [
                 <path d="M21 20l3 3 3-3" stroke="url(#s3-grad)" strokeWidth="2" strokeLinecap="round" />
                 <defs>
                     <linearGradient id="s3-grad" x1="10" y1="10" x2="38" y2="38" gradientUnits="userSpaceOnUse">
-                        <stop stopColor="#0E6B8A" /><stop offset="1" stopColor="#1A9BC0" />
+                        <stop stopColor="#0d9488" /><stop offset="1" stopColor="#2dd4bf" />
                     </linearGradient>
                 </defs>
             </svg>
@@ -76,7 +76,7 @@ const SERVICES = [
                 <path d="M14 24h20" stroke="url(#s4-grad)" strokeWidth="1.5" strokeDasharray="2 2" />
                 <defs>
                     <linearGradient id="s4-grad" x1="10" y1="10" x2="38" y2="38" gradientUnits="userSpaceOnUse">
-                        <stop stopColor="#1A6FA8" /><stop offset="1" stopColor="#C9973B" />
+                        <stop stopColor="#0284c7" /><stop offset="1" stopColor="#d97706" />
                     </linearGradient>
                 </defs>
             </svg>
@@ -98,7 +98,7 @@ const SERVICES = [
                 <circle cx="30" cy="21" r="3" stroke="url(#s5-grad)" strokeWidth="2" />
                 <defs>
                     <linearGradient id="s5-grad" x1="10" y1="10" x2="38" y2="38" gradientUnits="userSpaceOnUse">
-                        <stop stopColor="#C9973B" /><stop offset="1" stopColor="#2E8BC0" />
+                        <stop stopColor="#d97706" /><stop offset="1" stopColor="#0ea5e9" />
                     </linearGradient>
                 </defs>
             </svg>
@@ -118,7 +118,7 @@ const SERVICES = [
                 <path d="M16 30h16" stroke="url(#s6-grad)" strokeWidth="2" strokeLinecap="round" />
                 <defs>
                     <linearGradient id="s6-grad" x1="10" y1="10" x2="38" y2="38" gradientUnits="userSpaceOnUse">
-                        <stop stopColor="#0A1E3D" /><stop offset="1" stopColor="#1A6FA8" />
+                        <stop stopColor="#0f172a" /><stop offset="1" stopColor="#0284c7" />
                     </linearGradient>
                 </defs>
             </svg>
@@ -139,7 +139,7 @@ const SERVICES = [
                 <circle cx="27" cy="21" r="1.5" fill="url(#s7-grad)" />
                 <defs>
                     <linearGradient id="s7-grad" x1="10" y1="10" x2="38" y2="38" gradientUnits="userSpaceOnUse">
-                        <stop stopColor="#2196F3" /><stop offset="1" stopColor="#4CD9FF" />
+                        <stop stopColor="#0ea5e9" /><stop offset="1" stopColor="#38bdf8" />
                     </linearGradient>
                 </defs>
             </svg>
@@ -159,7 +159,7 @@ const SERVICES = [
                 <path d="M18 26l-2 8M24 24v10M30 26l2 8" stroke="url(#s8-grad)" strokeWidth="2" strokeLinecap="round" />
                 <defs>
                     <linearGradient id="s8-grad" x1="10" y1="10" x2="38" y2="38" gradientUnits="userSpaceOnUse">
-                        <stop stopColor="#C9973B" /><stop offset="1" stopColor="#FF6B6B" />
+                        <stop stopColor="#d97706" /><stop offset="1" stopColor="#fbbf24" />
                     </linearGradient>
                 </defs>
             </svg>

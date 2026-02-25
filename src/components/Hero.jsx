@@ -56,7 +56,7 @@ export default function Hero() {
                         Call Now — Free Consultation
                     </a>
                     <a
-                        href="https://www.google.com/maps/place/Bliss+Dental+Care/@28.5975153,77.3675469,17z"
+                        href="https://maps.app.goo.gl/KinTmZdnnCN6Lmv79"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="btn btn-outline"

@@ -36,7 +36,7 @@
 .hero__bg-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(135deg, rgba(10, 30, 61, 0.88) 0%, rgba(10, 30, 61, 0.7) 50%, rgba(18, 41, 82, 0.82) 100%);
+    background: linear-gradient(135deg, rgba(15, 23, 42, 0.88) 0%, rgba(15, 23, 42, 0.7) 50%, rgba(30, 41, 59, 0.82) 100%);
 }
 
 .hero__bg-gradient {
@@ -62,7 +62,7 @@
 .hero__orb--1 {
     width: 500px;
     height: 500px;
-    background: radial-gradient(circle, #2E8BC0, transparent 70%);
+    background: radial-gradient(circle, var(--c-blue), transparent 70%);
     top: -100px;
     right: -80px;
     animation-delay: 0s;
@@ -71,7 +71,7 @@
 .hero__orb--2 {
     width: 300px;
     height: 300px;
-    background: radial-gradient(circle, #C9973B, transparent 70%);
+    background: radial-gradient(circle, var(--c-gold), transparent 70%);
     bottom: 100px;
     right: 200px;
     animation-delay: 3s;
@@ -97,7 +97,7 @@
 }
 
 .hero__headline-accent {
-    background: linear-gradient(135deg, #4AB0E8 0%, #C9973B 100%);
+    background: linear-gradient(135deg, var(--c-blue-light) 0%, var(--c-gold) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;

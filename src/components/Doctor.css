@@ -9,8 +9,8 @@
     position: absolute;
     inset: 0;
     background:
-        radial-gradient(ellipse 60% 60% at 110% 50%, rgba(26, 111, 168, 0.25) 0%, transparent 60%),
-        radial-gradient(ellipse 40% 40% at -10% 80%, rgba(201, 151, 59, 0.12) 0%, transparent 60%);
+        radial-gradient(ellipse 60% 60% at 110% 50%, rgba(2, 132, 199, 0.25) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 40% at -10% 80%, rgba(217, 119, 6, 0.12) 0%, transparent 60%);
     pointer-events: none;
 }
 
@@ -55,7 +55,7 @@
 .doctor__img-bg {
     position: absolute;
     inset: 0;
-    background: linear-gradient(135deg, rgba(26, 111, 168, 0.15), rgba(201, 151, 59, 0.08));
+    background: linear-gradient(135deg, rgba(2, 132, 199, 0.15), rgba(217, 119, 6, 0.08));
     border-radius: var(--radius-lg);
     border: 1px solid rgba(255, 255, 255, 0.1);
 }
@@ -82,9 +82,9 @@
 }
 
 .credential-pill {
-    background: rgba(26, 111, 168, 0.2);
-    border: 1px solid rgba(26, 111, 168, 0.4);
-    color: #a0d4f5;
+    background: rgba(2, 132, 199, 0.2);
+    border: 1px solid rgba(2, 132, 199, 0.4);
+    color: #7dd3fc;
     font-size: 0.75rem;
     font-weight: 700;
     padding: 0.3rem 0.7rem;
@@ -94,9 +94,9 @@
 }
 
 .credential-pill.gold {
-    background: rgba(201, 151, 59, 0.2);
-    border-color: rgba(201, 151, 59, 0.4);
-    color: #f0cb7a;
+    background: rgba(217, 119, 6, 0.2);
+    border-color: rgba(217, 119, 6, 0.4);
+    color: #fcd34d;
 }
 
 /* ── Info ── */

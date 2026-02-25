@@ -6,7 +6,7 @@ const REVIEWS = [
         id: 1,
         name: 'Priya Sharma',
         initials: 'PS',
-        color: '#1A6FA8',
+        color: '#0284c7',
         rating: 5,
         date: 'January 2025',
         service: 'Dental Implants',
@@ -16,7 +16,7 @@ const REVIEWS = [
         id: 2,
         name: 'Rahul Mehta',
         initials: 'RM',
-        color: '#0E6B8A',
+        color: '#0369a1',
         rating: 5,
         date: 'December 2024',
         service: 'Root Canal Treatment',
@@ -26,7 +26,7 @@ const REVIEWS = [
         id: 3,
         name: 'Sunita Verma',
         initials: 'SV',
-        color: '#C9973B',
+        color: '#d97706',
         rating: 5,
         date: 'November 2024',
         service: 'Teeth Whitening',
@@ -36,7 +36,7 @@ const REVIEWS = [
         id: 4,
         name: 'Amit Singh',
         initials: 'AS',
-        color: '#155A8C',
+        color: '#38bdf8',
         rating: 5,
         date: 'October 2024',
         service: 'Braces',
@@ -46,7 +46,7 @@ const REVIEWS = [
         id: 5,
         name: 'Kavya Nair',
         initials: 'KN',
-        color: '#1A8A6F',
+        color: '#0d9488',
         rating: 5,
         date: 'September 2024',
         service: 'Laser Dentistry',
@@ -56,7 +56,7 @@ const REVIEWS = [
         id: 6,
         name: 'Vikram Joshi',
         initials: 'VJ',
-        color: '#8A1515',
+        color: '#be123c',
         rating: 5,
         date: 'August 2024',
         service: 'Crown & Bridge',
@@ -185,25 +185,25 @@ export default function Testimonials() {
                 {/* Trust badges */}
                 <div className="testimonials__trust">
                     <div className="trust-item">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A6FA8" strokeWidth="2">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0284c7" strokeWidth="2">
                             <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
                         </svg>
                         <span>NABH Standards</span>
                     </div>
                     <div className="trust-item">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A6FA8" strokeWidth="2">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0284c7" strokeWidth="2">
                             <circle cx="12" cy="8" r="4" /><path d="M6 20v-2a6 6 0 0112 0v2" />
                         </svg>
                         <span>10,000+ Happy Patients</span>
                     </div>
                     <div className="trust-item">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A6FA8" strokeWidth="2">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0284c7" strokeWidth="2">
                             <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z" />
                         </svg>
                         <span>Rated #1 in Sector 61</span>
                     </div>
                     <div className="trust-item">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A6FA8" strokeWidth="2">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0284c7" strokeWidth="2">
                             <polyline points="20 6 9 17 4 12" />
                         </svg>
                         <span>15+ Years Experience</span>
